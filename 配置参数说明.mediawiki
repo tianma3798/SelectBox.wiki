@@ -1,4 +1,4 @@
-`        //默认参数设置
+        //默认参数设置
         var defaults = {
             width: 150,//控件的宽度
             panelWidth: 'auto',//显示结果的宽度
@@ -26,4 +26,4 @@
             },//选中事件
             maxSize: undefined,//指定选中个数的最大值
             level: 1//指定显示内容的级别 
-        }`
+        }
